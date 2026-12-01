@@ -1,0 +1,30 @@
+Dragon Pet Rust
+
+Windows x64 portable desktop companion.
+
+START
+1. Extract the entire ZIP to a writable folder.
+2. Open the Dragon-Pet-Rust folder.
+3. Double-click dragon-rust.exe.
+
+No installer, Rust, .NET or separate Visual C++ runtime is needed.
+The artwork and animations are embedded in the executable.
+No console window opens. Starting it again does not create a second copy.
+
+CONTROLS
+Right-click the dragon or click its notification-area icon near the clock.
+The menu provides Size, Roam / walk, Stay here, Fly / mist jump,
+Lie down / sleep / Wake up, and Exit.
+Choose Exit to close the application.
+
+PREFERENCES
+Size and roaming choices are saved in dragon-rust.ini beside the executable.
+A clean copy starts with Small (190 logical pixels) and Roam.
+Keep the extracted folder writable so your choices can be saved.
+The application does not add itself to Windows startup.
+
+OPTIONAL DESKTOP SHORTCUT
+Create a shortcut to dragon-rust.exe if you want one on your Desktop.
+Keep the extracted folder in place while using that shortcut.
+
+Do not run the application from inside the ZIP. Extract it first.
